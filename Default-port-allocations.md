@@ -1038,6 +1038,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 10043 | [DFIR-IRIS Exporter](https://github.com/monjiapawne/iris_exporter) |
 | 10044 | [ARRIS CM3500B CE (EuroDOCSIS 3.0 / DOCSIS 3.1) cable modem Exporter](https://github.com/shift/cm3500-b-ce-exporter) |
 | 10045 | [Garmin Connect Exporter](https://github.com/barnes-c/garmin_exporter/) |
+| 10046 | Dirigera: [Go](https://github.com/rtoma/dirigera-prometheus-exporter), [Python](https://github.com/leoxiong/dirigera-exporter) |
 | 10080 | UNALLOCATED (To avoid collision with [Amanda](https://www.amanda.org/) and [blocked by web browsers](https://github.com/whatwg/fetch/pull/1214)
 | 10100 | [aws_quota_exporter](https://github.com/emylincon/aws_quota_exporter) |
 | 10101 | [Prometheus Android Exporter](https://github.com/birdthedeveloper/prometheus-android-exporter) |
