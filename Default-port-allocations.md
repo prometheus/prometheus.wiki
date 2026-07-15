@@ -824,7 +824,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9872 | [File Exporter](https://github.com/weibeld/file-exporter) |
 | 9873 | [MQ Exporter](https://github.com/agebhar1/mq_exporter) |
 | 9874 | [Personal Weather Station Exporter](https://github.com/JohnOrthoefer/pws-exporter) |
-| 9875 | [OTRS Exporter](https://github.com/JulianDroste/otrs_exporter) |
+| 9875 | [OTRS Exporter](https://github.com/JulianDroste/otrs_exporter), [prometheus-dcache-exporter](https://gitlab.com/calestyo/prometheus-dcache-exporter) |
 | 9876 | [energomera-exporter Energomera's electricity meter exporter](https://github.com/peak-load/energomera_exporter), [dCache Exporter](https://github.com/dcache/dcache) |
 | 9877 | [Clash exporter](https://github.com/elonzh/clash_exporter) |
 | 9878 | [Prometheus Relay Exporter](https://github.com/hhromic/prometheus-relay-exporter) |
