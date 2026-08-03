@@ -1044,6 +1044,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 10100 | [aws_quota_exporter](https://github.com/emylincon/aws_quota_exporter) |
 | 10101 | [Prometheus Android Exporter](https://github.com/birdthedeveloper/prometheus-android-exporter) |
 | 10111 | [Znuny Exporter](https://github.com/znuny/Znuny-PrometheusExporter) |
+| 10192 | [nvme_logpage_exporter](https://github.com/ristir/nvme-logpage-exporter) |
 | 10200 | [Hardware Observer Operator](https://github.com/canonical/hardware-observer-operator/) |
 | 10201 | [Hangfire exporter](https://github.com/rovnik/hangfire-exporter/) |
 | 10998 | [E3DC Power Management System Exporter](https://github.com/MatrixCrawler/E3DC-Prometheus-Exporter)
