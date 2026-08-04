@@ -1040,6 +1040,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 10045 | [Garmin Connect Exporter](https://github.com/barnes-c/garmin_exporter/) |
 | 10046 | Dirigera: [Go](https://github.com/rtoma/dirigera-prometheus-exporter), [Python](https://github.com/leoxiong/dirigera-exporter) |
 | 10047 | [prickle-exporter (host, container and GPU metrics)](https://github.com/starkdrift/prickle-exporter) |
+| 10048 | [omni_exporter (Sidero - Talos cluster mgmt)](https://github.com/siderolabs/omni_exporter) |
 | 10080 | UNALLOCATED (To avoid collision with [Amanda](https://www.amanda.org/) and [blocked by web browsers](https://github.com/whatwg/fetch/pull/1214)
 | 10100 | [aws_quota_exporter](https://github.com/emylincon/aws_quota_exporter) |
 | 10101 | [Prometheus Android Exporter](https://github.com/birdthedeveloper/prometheus-android-exporter) |
