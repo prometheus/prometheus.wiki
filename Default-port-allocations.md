@@ -1044,6 +1044,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 10049 | [dbx DriveRack PA2 Exporter](https://github.com/TilmannF/pa2_exporter) |
 | 10050 | Puppet Data Connector (WIP / @albatrossflavour) |
 | 10051 | Puppet Data Connector mTLS (WIP / @albatrossflavour) |
+| 10052 | [Ubuntu Pro Updates Exporter](https://github.com/basecamp/ubuntu_pro_updates_exporter)
 | 10080 | UNALLOCATED (To avoid collision with [Amanda](https://www.amanda.org/) and [blocked by web browsers](https://github.com/whatwg/fetch/pull/1214)
 | 10100 | [aws_quota_exporter](https://github.com/emylincon/aws_quota_exporter) |
 | 10101 | [Prometheus Android Exporter](https://github.com/birdthedeveloper/prometheus-android-exporter) |
