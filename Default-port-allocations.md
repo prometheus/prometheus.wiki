@@ -1039,6 +1039,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 10044 | [ARRIS CM3500B CE (EuroDOCSIS 3.0 / DOCSIS 3.1) cable modem Exporter](https://github.com/shift/cm3500-b-ce-exporter) |
 | 10045 | [Garmin Connect Exporter](https://github.com/barnes-c/garmin_exporter/) |
 | 10046 | Dirigera: [Go](https://github.com/rtoma/dirigera-prometheus-exporter), [Python](https://github.com/leoxiong/dirigera-exporter) |
+| 10047 | [sip-exporter](https://github.com/aibudaevv/sip-exporter) |
 | 10048 | [omni_exporter (Sidero - Talos cluster mgmt)](https://github.com/siderolabs/omni_exporter) |
 | 10049 | [dbx DriveRack PA2 Exporter](https://github.com/TilmannF/pa2_exporter) |
 | 10050 | Puppet Data Connector (WIP / @albatrossflavour) |
