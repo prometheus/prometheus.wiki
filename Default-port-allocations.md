@@ -965,6 +965,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 8000 | [CXP (Resource-friendly Docker Container Exporter for Prometheus) +45 Stars](https://github.com/Shayan-Ghani/Container-Exporter)
 | 2112 | [Tetragon](https://github.com/cilium/tetragon/)
 | 2223 | [Inspektor Gadget](https://github.com/inspektor-gadget/inspektor-gadget)
+| 2610 | [security.txt Exporter](https://github.com/digineo/securitytxt-exporter) |
 | 3105 | [Solis Exporter](https://github.com/candlerb/solis_exporter)
 | 3903 | [mtail](https://github.com/google/mtail) |
 | 4040 | [prometheus-nginxlog-exporter](https://github.com/martin-helmich/prometheus-nginxlog-exporter) |
