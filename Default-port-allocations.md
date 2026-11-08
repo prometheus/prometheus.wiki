@@ -1063,6 +1063,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 10200 | [Hardware Observer Operator](https://github.com/canonical/hardware-observer-operator/) |
 | 10201 | [Hangfire exporter](https://github.com/rovnik/hangfire-exporter/) |
 | 10998 | [E3DC Power Management System Exporter](https://github.com/MatrixCrawler/E3DC-Prometheus-Exporter)
+| 10999 | [Revocation Exporter](https://github.com/lindhor/revocation-exporter)
 | 11000 | [F5 BIG-IP Exporter](https://github.com/Haameed/f5_bigip_exporter)
 | 11111 | [Foreman Exporter](https://github.com/fgouteroux/foreman_exporter) |
 | 11112 | [Threshold Exporter](https://github.com/fgouteroux/threshold_exporter) |
