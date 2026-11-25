@@ -1056,6 +1056,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 10060 | [mssql-exporter](https://github.com/viniciussouzao/mssql-exporter) (Microsoft SQL Server) |
 | 10061 | [ros2_pulse exporter (pulse-export)](https://github.com/TanayK07/ros2_pulse) (ROS 2 topic rates) |
 | 10062 | [Metric Usage Exporter](https://github.com/parthivrmenon/metric_usage_exporter)|
+| 10063 | [flop-watch](https://github.com/tarikcaykara/flop-watch) (FLOP Network RPC, finality and faucet health) |
 | 10080 | UNALLOCATED (To avoid collision with [Amanda](https://www.amanda.org/) and [blocked by web browsers](https://github.com/whatwg/fetch/pull/1214)
 | 10100 | [aws_quota_exporter](https://github.com/emylincon/aws_quota_exporter) |
 | 10101 | [Prometheus Android Exporter](https://github.com/birdthedeveloper/prometheus-android-exporter) |
