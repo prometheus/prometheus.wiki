@@ -1058,6 +1058,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 10062 | [Metric Usage Exporter](https://github.com/parthivrmenon/metric_usage_exporter)|
 | 10063 | [flop-watch](https://github.com/tarikcaykara/flop-watch) (FLOP Network RPC, finality and faucet health) |
 | 10064 | [Technitium DNS exporter](https://github.com/ishuar/technitium_exporter) |
+| 10065 | [Qualcomm board exporter](https://github.com/robertvandervoort/qcom-prom-exporter) (Hexagon NPU, Adreno GPU, thermal, board power) |
 | 10080 | UNALLOCATED (To avoid collision with [Amanda](https://www.amanda.org/) and [blocked by web browsers](https://github.com/whatwg/fetch/pull/1214)
 | 10100 | [aws_quota_exporter](https://github.com/emylincon/aws_quota_exporter) |
 | 10101 | [Prometheus Android Exporter](https://github.com/birdthedeveloper/prometheus-android-exporter) |
