@@ -969,6 +969,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 3105 | [Solis Exporter](https://github.com/candlerb/solis_exporter)
 | 3903 | [mtail](https://github.com/google/mtail) |
 | 4040 | [prometheus-nginxlog-exporter](https://github.com/martin-helmich/prometheus-nginxlog-exporter) |
+| 4777 | [gRPC streams checker](https://github.com/youngpabl0/grpc-streams-checker) |
 | 5006 | [Neptune Fusion Apex Exporter](https://github.com/dl-romero/neptune_exporter) |
 | 5555 | [prometheus-jdbc-exporter](https://github.com/sysco-middleware/prometheus-jdbc-exporter), any Java DB driver |
 | 6060 | [Crowdsec Exporter](https://docs.crowdsec.net/Crowdsec/v1/observability/prometheus/)
